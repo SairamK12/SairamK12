@@ -1,6 +1,8 @@
 # Hi, I'm Sairam 👋
 
-I build games and web apps with JavaScript.
+I'm an information systems student into tech. I build games and web apps with JavaScript, from a 3D open-world game you can play in your browser to an NBA stats tracker with a React frontend and a Python backend.
+
+My projects cover both sides of an app: the part people see and interact with, and the data and logic that make it work.
 
 ## Featured Projects
 
