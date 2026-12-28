@@ -1,4 +1,4 @@
-# Hi, I'm Sairam 👋
+# Hi, I'm Sairam Koppula 👋
 
 I'm an information systems student into tech. I build games and web apps with JavaScript, from a 3D open-world game you can play in your browser to an NBA stats tracker with a React frontend and a Python backend.
 
